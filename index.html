@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2221122318411324');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2221122318411324&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#12081f;
+  --card:#1e1234;
+  --glass:rgba(255,255,255,0.06);
+  --border:rgba(255,255,255,0.12);
+  --primary:#7c3aed;
+  --accent:#c084fc;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+
+*{box-sizing:border-box}
+html{font-size:16px}
+
+body{
+  margin:0;
+  font-family:Inter,system-ui,sans-serif;
+  background:
+    radial-gradient(900px 500px at 10% -10%, #7c3aed, transparent),
+    radial-gradient(800px 400px at 90% 10%, #c084fc, transparent),
+    var(--bg);
+  color:var(--text);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:96px 20px;
+}
+
+/* HERO */
+.hero{
+  max-width:860px;
+  margin:0 auto 96px;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:2.75rem;
+  font-weight:700;
+  letter-spacing:-0.02em;
+  margin:0 0 20px;
+  line-height:1.2;
+}
+
+.hero p{
+  font-size:1.125rem;
+  color:var(--muted);
+  margin:0 0 36px;
+}
+
+/* TOP CTA */
+.top-cta{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.top-cta a{
+  padding:16px 44px;
+  background:#ffffff;
+  color:#12081f;
+  font-weight:600;
+  font-size:1rem;
+  text-decoration:none;
+  border-radius:999px;
+}
+
+.top-cta small{
+  margin-top:12px;
+  font-size:0.8rem;
+  color:var(--muted);
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:32px;
+  margin-bottom:112px;
+}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr}
+}
+
+.card{
+  background:linear-gradient(180deg,var(--glass),transparent);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:36px;
+}
+
+.card h3{
+  margin:0 0 16px;
+  font-size:1.25rem;
+  font-weight:600;
+}
+
+.card ul{
+  padding-left:18px;
+  margin:0;
+}
+
+.card li{
+  margin-bottom:10px;
+  color:#d1d5db;
+  font-size:0.95rem;
+}
+
+/* LEGAL */
+.legal{
+  max-width:980px;
+  margin:0 auto 120px;
+  background:linear-gradient(180deg,rgba(192,132,252,.12),transparent);
+  border:1px solid var(--border);
+  border-radius:28px;
+  padding:56px;
+}
+
+.legal h2{
+  margin:0 0 24px;
+  font-size:1.75rem;
+  font-weight:600;
+}
+
+.legal strong{
+  display:block;
+  margin:28px 0 12px;
+  font-weight:600;
+}
+
+.legal ul{
+  padding-left:20px;
+  margin:0;
+}
+
+.legal li{
+  margin-bottom:10px;
+  font-size:0.95rem;
+}
+
+.legal p{
+  margin-top:24px;
+  color:var(--muted);
+  font-size:0.95rem;
+}
+
+/* CTA */
+.cta{
+  max-width:900px;
+  margin:0 auto;
+  text-align:center;
+  padding:88px 32px;
+  background:linear-gradient(135deg,#7c3aed,#c084fc);
+  border-radius:34px;
+}
+
+.cta h2{
+  font-size:2rem;
+  font-weight:600;
+  margin:0 0 16px;
+}
+
+.cta p{
+  font-size:1.1rem;
+  margin:0 0 40px;
+  opacity:.9;
+}
+
+.cta a{
+  padding:18px 48px;
+  background:#ffffff;
+  color:#12081f;
+  font-weight:600;
+  font-size:1rem;
+  text-decoration:none;
+  border-radius:999px;
+}
+
+.cta small{
+  display:block;
+  margin-top:16px;
+  font-size:0.8rem;
+  opacity:.85;
+}
+
+/* FOOTER */
+footer{
+  max-width:900px;
+  margin:120px auto 0;
+  padding-top:40px;
+  border-top:1px solid var(--border);
+  text-align:center;
+  font-size:0.85rem;
+  color:var(--muted);
+}
+
+footer a{
+  color:#c084fc;
+  margin:0 10px;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<!-- HERO -->
+<div class="hero">
+  <h1>RAJA ANNA</h1>
+  <p>
+    Opinion-driven cricket match analysis and discussion shared
+    for educational and entertainment purposes only.
+  </p>
+
+  <div class="top-cta">
+    <a href="https://t.me/+1q2R853-wB1mMjk1" target="_blank">
+      View Telegram Channel
+    </a>
+    <small>18+ only · Redirects to Telegram</small>
+  </div>
+</div>
+
+<!-- GRID -->
+<div class="grid">
+  <div class="card">
+    <h3>What We Share</h3>
+    <ul>
+      <li>Pre-match analysis</li>
+      <li>Statistical insights</li>
+      <li>Team and pitch discussion</li>
+      <li>Post-match learning reviews</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>What We Do Not Do</h3>
+    <ul>
+      <li>No betting or gambling</li>
+      <li>No guaranteed outcomes</li>
+      <li>No accuracy or certainty claims</li>
+      <li>No money linked to match results</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Who This Is For</h3>
+    <ul>
+      <li>Cricket enthusiasts</li>
+      <li>Analysis-focused viewers</li>
+      <li>Educational discussion seekers</li>
+    </ul>
+  </div>
+</div>
+
+<!-- LEGAL -->
+<div class="legal">
+  <h2>Legal & Usage Reality (India)</h2>
+
+  <strong>What is allowed</strong>
+  <ul>
+    <li>Sharing opinions and match analysis</li>
+    <li>Educational and entertainment discussion</li>
+    <li>Running a content-based Telegram channel</li>
+  </ul>
+
+  <strong>What is not allowed</strong>
+  <ul>
+    <li>Promoting or facilitating betting or gambling</li>
+    <li>Claiming guaranteed wins or certainty</li>
+    <li>Taking money linked to match outcomes</li>
+    <li>Misleading users with false promises</li>
+  </ul>
+
+  <p>
+    This platform follows applicable Indian laws including the Public Gambling Act,
+    IT Act, and Consumer Protection Act. All content is opinion-based and outcomes are uncertain.
+  </p>
+</div>
+
+<!-- BOTTOM CTA -->
+<div class="cta">
+  <h2>View the Telegram Channel</h2>
+  <p>Access cricket analysis and discussion posts.</p>
+  <a href="https://t.me/+1q2R853-wB1mMjk1" target="_blank">
+    Open on Telegram
+  </a>
+  <small>18+ only · Redirects to Telegram</small>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <a href="/about.html">About</a>
+    <a href="/privacy-policy.html">Privacy Policy</a>
+    <a href="/terms.html">Terms & Conditions</a>
+    <a href="/disclaimer.html">Disclaimer</a>
+    <a href="/contact.html">Contact</a>
+  </div>
+  <p>
+    This channel shares cricket match analysis and opinion-based discussions
+    for educational and entertainment purposes only.
+  </p>
+</footer>
+
+</div>
+</body>
+</html>
